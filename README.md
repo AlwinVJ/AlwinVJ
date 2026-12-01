@@ -81,8 +81,20 @@ I build practical AI systems end to end in Python, from data analysis and model 
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=AlwinVJ&show_icons=true&hide_border=true&bg_color=0D1117&title_color=2E8B57&icon_color=2E8B57&text_color=C9D1D9" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AlwinVJ&layout=donut&langs_count=6&hide=c,c%2B%2B&hide_border=true&bg_color=0D1117&title_color=2E8B57&text_color=C9D1D9" alt="Top languages" />
+<a href="https://github.com/AlwinVJ">
+  <img src="https://img.shields.io/github/followers/AlwinVJ?style=for-the-badge&logo=github&logoColor=white&label=Followers&labelColor=0D1117&color=2E8B57" alt="GitHub followers" />
+</a>
+<a href="https://github.com/AlwinVJ?tab=repositories">
+  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FAlwinVJ&query=%24.public_repos&style=for-the-badge&logo=github&logoColor=white&label=Public%20Repos&labelColor=0D1117&color=2E8B57" alt="Public repositories" />
+</a>
+
+<br><br>
+
+<img src="https://streak-stats.demolab.com/?user=AlwinVJ&theme=dark&hide_border=true&background=0D1117&ring=2E8B57&fire=2E8B57&currStreakNum=C9D1D9&sideNums=C9D1D9&currStreakLabel=2E8B57&sideLabels=C9D1D9&dates=8B949E" alt="GitHub streak stats" />
+
+<br><br>
+
+<img src="https://ghchart.rshah.org/2E8B57/AlwinVJ" alt="GitHub contribution graph" width="90%" />
 
 </div>
 
