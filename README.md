@@ -94,8 +94,6 @@ I build practical AI systems end to end in Python, from data analysis and model 
 
 <br><br>
 
-<img src="https://ghchart.rshah.org/2E8B57/AlwinVJ" alt="GitHub contribution graph" width="90%" />
-
 </div>
 
 <br>
