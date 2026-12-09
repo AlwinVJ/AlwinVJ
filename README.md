@@ -63,8 +63,6 @@ I build practical AI systems end to end in Python, from data analysis and model 
       <b><a href="https://github.com/AlwinVJ/resume_analyzer.git">Resume Analyzer</a></b><br><br>
       An AI-powered recruitment platform that screens resumes against job descriptions using semantic search, hybrid retrieval, and AI-driven candidate insights.
     </td>
-  </tr>
-  <tr>
     <td colspan="2" valign="top">
       <b><a href="https://github.com/AlwinVJ/eda-with-python">EDA with Python</a></b><br><br>
       Interactive EDA learning resource with visual explanations and <i>Eddie</i>, an AI chatbot that gives page-specific guidance.
